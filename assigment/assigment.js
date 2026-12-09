@@ -1,3 +1,4 @@
+//1
 // let btn = document.getElementById("btn")
 // console.log(btn)
 // let pa = document.getElementById("pa")
@@ -8,6 +9,7 @@
 // })
 
 
+//2
 // let b = document.getElementById("b")
 // console.log("b")
 // let s = document.getElementById("s")
@@ -19,6 +21,7 @@
 // })
 
 
+//3
 // let nn = document.getElementById("nn")
 // console.log(nn)
 // let did = document.getElementById("did")
@@ -29,6 +32,7 @@
 // })
 
 
+//5
 // let btn = document.getElementById("btn")
 // console.log(btn)
 // let h = document.getElementById("h")
@@ -37,6 +41,7 @@
 // })
 
 
+//6
 // let h1 = document.getElementById("heading");
 // let btn1 = document.getElementById("btn1");
 // let btn2 = document.getElementById("btn2");
@@ -59,6 +64,7 @@
 // })
 
 
+//7
 // btn1 = document.getElementById("btn1")
 // btn2 = document.getElementById("btn2")
 // btn1.addEventListener("click",function(){
@@ -73,6 +79,7 @@
 // })
 
 
+//8
 // let inp = document.getElementById("dd")
 // console.log(inp)
 // inp.addEventListener("keydown",function(e){
